@@ -15,3 +15,7 @@ repositories:
     type: git
     url: git@github.com:YS-KID/go2.git
     version: main
+  zenoh_bridge:
+    type: git
+    url: git@github.com:sbgisen/zenoh_bridge.git
+    version: jazzy-devel

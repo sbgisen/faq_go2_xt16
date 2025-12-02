@@ -1,0 +1,28 @@
+services:
+  ros2:
+    image: go2-humble:latest
+    container_name: go2-humble
+    privileged: true
+    network_mode: host
+    stdin_open: true
+    tty: true
+    environment:
+      - TZ=Asia/Tokyo
+      - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+    volumes:
+      - ../humble_ws:/ws:rw
+    command: bash
+
+  # GUI有りプロファイル用
+  ros2-gui:
+    extends: ros2
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - XAUTHORITY=/tmp/.docker.xauth
+    volumes:
+      - ../humble_ws:/ws:rw
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /tmp/.docker.xauth:/tmp/.docker.xauth
+    profiles:
+      - gui
