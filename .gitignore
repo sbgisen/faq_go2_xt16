@@ -1,0 +1,3 @@
+# humble_ws (keep go2.repos for vcs import)
+humble_ws/*
+!humble_ws/go2.repos

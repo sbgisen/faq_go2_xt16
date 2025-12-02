@@ -1,0 +1,17 @@
+repositories:
+  lidar_localization_ros2:
+    type: git
+    url: git@github.com:sbgisen/lidar_localization_ros2.git
+    version: fix/initial_pose
+  map_orchestrator:
+    type: git
+    url: .
+    version: feature/manage_map
+  ndt_omp_ros2:
+    type: git
+    url: git@github.com:rsasaki0109/ndt_omp_ros2.git
+    version: humble
+  go2:
+    type: git
+    url: git@github.com:YS-KID/go2.git
+    version: main
